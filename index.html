@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KMokone — Kanso: Remote for Apple TV</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0b0b0e;
+      --card: #14151a;
+      --text: #f4f4f6;
+      --muted: #9a9da8;
+      --accent: #0a84ff;
+      --border: #24262f;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f5f4f0;
+        --card: #ffffff;
+        --text: #111113;
+        --muted: #5d606c;
+        --border: #e3e4ea;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 24px 16px;
+      line-height: 1.6;
+    }
+    main {
+      width: 100%;
+      max-width: 560px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 30px;
+      text-align: center;
+    }
+    .logo {
+      width: 72px;
+      height: 72px;
+      border-radius: 18px;
+      margin: 0 auto 18px;
+      display: block;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    }
+    h1 { margin: 0 0 6px; font-size: 1.7rem; letter-spacing: -0.02em; }
+    .sub { margin: 0 0 22px; color: var(--muted); font-size: 1rem; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 24px;
+    }
+    a.btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+      color: var(--text);
+      transition: opacity 0.15s ease;
+    }
+    a.btn.primary {
+      background: var(--text);
+      color: var(--bg);
+      border-color: transparent;
+    }
+    a.btn:hover { opacity: 0.85; }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <svg class="logo" viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg" aria-label="Kanso logo">
+      <rect width="108" height="108" rx="24" fill="#F5F4F0" />
+      <path d="M 65.5 29.8 C 52.0 23.6 35.8 29.5 29.6 43.0 C 23.4 56.5 29.3 72.7 42.8 78.9 C 56.3 85.1 72.5 79.2 78.7 65.7 C 81.8 59.0 82.0 51.4 79.4 44.8"
+            fill="none" stroke="#111113" stroke-width="6.8" stroke-linecap="round" />
+      <circle cx="75.5" cy="34.5" r="5.4" fill="#E53935" />
+      <path d="M 48.5 44.8 L 63.5 54.0 L 48.5 63.2 Z"
+            fill="#111113" stroke="#111113" stroke-width="2.4" stroke-linejoin="round" />
+    </svg>
+    <h1>Kanso</h1>
+    <p class="sub">Minimalist Wi-Fi remote for Apple TV on Android — touchpad, clickwheel, keyboard, voice control, and home-screen widget.</p>
+    <div class="links">
+      <a class="btn primary" href="kanso/privacy.html">Privacy Policy</a>
+      <a class="btn" href="mailto:kmokone.apps@gmail.com">Support</a>
+    </div>
+    <footer>
+      Published by <strong>KMokone</strong> · Independent app, not affiliated with Apple Inc.
+    </footer>
+  </main>
+</body>
+</html>

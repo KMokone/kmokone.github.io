@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Kanso: Remote for Apple TV</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f1117;
+      --card: #181c26;
+      --text: #eef1f7;
+      --muted: #9aa4b8;
+      --accent: #0a84ff;
+      --border: #282e3d;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fb;
+        --card: #ffffff;
+        --text: #151821;
+        --muted: #5a6478;
+        --border: #e1e6f0;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 32px 16px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 26px;
+    }
+    h1 { margin-top: 0; font-size: 1.7rem; }
+    h2 { margin-top: 24px; font-size: 1.1rem; color: var(--accent); }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 20px; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>App:</strong> Kanso: Remote for Apple TV (<code>com.kmokone.tvremote</code>)<br />
+    <strong>Last updated:</strong> December 2026</p>
+
+    <p>Kanso is built to control your Apple TV directly over your home Wi-Fi network without cloud relays, user accounts, advertisements, or analytics tracking.</p>
+
+    <h2>1. Personal Data We Collect</h2>
+    <p><strong>None.</strong> Kanso does not collect, transmit, sell, or share any personal information, usage analytics, crash telemetry, location data, or advertising identifiers.</p>
+
+    <h2>2. Local Network &amp; Device Storage</h2>
+    <ul>
+      <li><strong>Local Wi-Fi discovery &amp; control:</strong> The app uses local multicast DNS (mDNS/Bonjour) and encrypted local TCP connections (HAP / Companion Link &amp; AirPlay 2) strictly between your Android device and your Apple TV on the same Wi-Fi network.</li>
+      <li><strong>On-device storage:</strong> Pairing cryptographic keys, device IP addresses, pinned favorite app IDs, and UI preferences (theme, haptics, sensitivity) are stored solely in private app storage on your Android device and are excluded from Android cloud backups.</li>
+      <li><strong>Remote keyboard text:</strong> Text typed into the app's remote keyboard is sent directly over your encrypted local Wi-Fi session to your Apple TV and is never logged or transmitted to any external server.</li>
+    </ul>
+
+    <h2>3. Optional External Services &amp; System Integrations</h2>
+    <ul>
+      <li><strong>App Icons:</strong> When listing apps installed on your Apple TV, the app makes read-only HTTPS requests to Apple's public iTunes Lookup/Search API (<code>itunes.apple.com</code>) using app bundle IDs or app names to display official app icons. Icons are cached locally on your device.</li>
+      <li><strong>Now Playing Cover Artwork:</strong> When your Apple TV reports a public HTTPS cover-artwork URL for the currently playing movie, show, or song, the app fetches that image over HTTPS solely to display it in the Now Playing bar and lock-screen media player.</li>
+      <li><strong>Kanso Voice (Optional Speech Recognition):</strong> Only when you explicitly tap a microphone button, Kanso listens using Android's built-in speech recognition service (with live in-app transcript), or falls back to Android's system voice dialog if you decline the microphone permission. Kanso never records audio in the background, never saves audio files, and requires no API keys. The text transcript is parsed locally on-device to execute commands on your Apple TV. (Handling of the speech audio itself is governed by your Android device's chosen system speech-recognition provider.)</li>
+    </ul>
+
+    <h2>4. Permissions Used</h2>
+    <ul>
+      <li><strong>Network / Wi-Fi / Multicast:</strong> Required to discover and communicate with your Apple TV over your local network.</li>
+      <li><strong>Vibrate:</strong> Provides optional tactile haptic feedback for remote buttons and scrubbing.</li>
+      <li><strong>Notifications &amp; Foreground Service (Media Playback):</strong> Used to display lock-screen playback controls and keep your remote connection active while switching apps or locking your screen. You can disable these at any time in the app's Settings.</li>
+      <li><strong>Microphone (<code>RECORD_AUDIO</code>, Optional):</strong> Requested only when you tap a microphone button so the in-app voice sheet can display live waveforms and streaming transcripts via Android's speech recognizer. Kanso never records or stores audio. If you decline, you can still use Android's system voice popup without granting this permission.</li>
+    </ul>
+
+    <h2>5. Children's Privacy</h2>
+    <p>Because Kanso collects no personal information from any user, it does not knowingly collect data from children under 13 (or the applicable age of digital consent in your region).</p>
+
+    <h2>6. Contact</h2>
+    <p>If you have questions about this Privacy Policy, you can contact the developer at <a href="mailto:kmokone.apps@gmail.com" style="color: var(--accent);">kmokone.apps@gmail.com</a>.</p>
+
+    <footer>
+      <strong>Disclaimer:</strong> Kanso is an independent, unofficial remote control application and is not affiliated with, endorsed by, or sponsored by Apple Inc. Apple TV, AirPlay, and tvOS are trademarks of Apple Inc.
+    </footer>
+  </main>
+</body>
+</html>
